@@ -12,10 +12,10 @@ Manual testing revealed what appears to be total lack of API validation on user 
 
 ## What Was Left as Manual Only and Why
 
-Why? 
+Why? The number one reason is because you told me to.
 
 
-![The number one reason is because you told me to.](./images/y.jpg)
+![](./images/y.jpg)
 
 
 **Filter UI behavior (odds slider inversion, calendar range)** - UI/UX bugs like this are possible to automate but typically low priority. Besides, having a person look at the website and the general UX experience often leads to finding more bugs (Pareto et al., 1906).
